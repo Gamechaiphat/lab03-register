@@ -1,8 +1,8 @@
-# Lab L3 · answers.md (TH)
+﻿# Lab L3 · answers.md (TH)
 
 ชื่อ-สกุล: ไชยภัทร อ่อนวันนา
 รหัสนักศึกษา: 67103150
-ลิงก์ repo: https://github.com/Gamechaiphat/lab03_register
+ลิงก์ repo: https://github.com/Gamechaiphat/lab03-register
 
 ## Q1 · Requirement → โค้ด
 [เขียนเอง]
